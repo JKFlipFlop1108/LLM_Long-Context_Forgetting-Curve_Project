@@ -1,0 +1,65 @@
+main topic 4
+4. The Forgetting Curve" in Long-Context SLMs 
+The Question: At what point does an SLM (3B-8B) with a 128k context window begin to 
+"lose the middle" compared to a 70B model? 
+● Goal: Test the theoretical limits of Long Context in smaller architectures. Many 2026 
+models claim 100k+ context, but they often "hallucinate" information located in the 
+middle of the prompt. 
+● Tasks: "Needle in a Haystack" tests, but with a twist: place conflicting information in 
+the prompt and see which one the model prioritizes (Recency Bias vs. Primacy Bias). 
+● Data: LongBench or custom-generated 100k-token "synthetic books." 
+● Metric: Recall Accuracy mapped against Token Position. 
+● Originality: You could create a "Heatmap of Attention" for 3B models to visualize 
+their "Blind Spots." 
+-------------------------------------------------------------------------------------
+
+reference topic 3
+3. Can a 2–3B small language model be effectively specialized for 
+evidence-grounded question answering through RAG, SFT, or a 
+hybrid of both? 
+Qwen2.5-3B-Instruct OR any other similar volume model   -SFT LoRA / QLoRA / PEFT-style SFT -RAG -Merge 
+analyze and summarise 
+based on the existing dataset 
+•HotpotQA 
+•PubMedQA 
+•FinanceBench 
+Ablation studies 
+The evaluation part will be similar to assignment 1 
+•instruction tuning 
+•prompting 
+•retrieval augmentation 
+•model adaptation 
+-------------------------------------------------------------------------------------
+
+reference topic 5
+5. Study of smaller models hallucination problem 
+Why the idea? -- Study based, less dead brain cell -- Address one of the most hot topic -- Hallucination -- Topic is fairly new and under-studied -- Scales perfectly for group project (by including more scenarios) 
+Intro: 
+Smaller LLMs models hallucinates alot: 
+● forgets facts easily 
+● misinterpretation 
+● less parameters leads to more guessing 
+With RAG widely deployed in industry but mostly with very large LLMs. Smaller models 
+which needed the most are under-studied. 
+Question & Goal: 
+Does adding RAG significantly reduce hallucinations in smaller LLMs compared to non-RAG 
+settings? 
+Small LLMs are explicitly designed for (or re-purposed to) specialized tasks, and this aligns 
+directly with RAG's most common use cases. 
+This study are here to quantify the effectiveness of RAG on smaller LLMs (in-progress: just 
+few ideas): 
+● How is it compared to LLMs without it? 
+● How is it compared to LLMs with long context? 
+● How is it compared to Larger LLMs? 
+Tasks: 
+● Factual accuracy 
+● Hallucination rate 
+● Sensitivity to retrieval quality 
+● Model variability across repeated runs 
+● Failure modes unique to RAG vs non‑RAG 
+Datasets: 
+● RAG: BM25 on wikipedia dumps 
+● Testing datasets for eval: Natural Questions (NQ) etc. 
+Related Studies: 
+A Survey on Collaborating Small and Large Language Models for Performance, 
+Cost-effectiveness, Cloud-edge Privacy, and Trustworthiness 

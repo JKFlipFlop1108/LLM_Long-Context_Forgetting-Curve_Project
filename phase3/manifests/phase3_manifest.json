@@ -1,0 +1,137 @@
+{
+  "timestamp_utc": "2026-03-30T17:47:57.768236+00:00",
+  "notebook_phase_name": "Phase 3 - Model-Facing I/O Validation and Prompt Contract Freeze",
+  "input": {
+    "phase2_manifest_path": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\manifests\\phase2_manifest.json",
+    "phase2_strict_input": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\processed\\processed_phase2_variants.jsonl",
+    "phase2_relaxed_v2_input": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\processed\\processed_phase2_variants_v2_relaxed.jsonl",
+    "input_variant_source": "strict_plus_relaxed_v2",
+    "selected_phase2_branches": [
+      "relaxed_v2",
+      "strict_main"
+    ]
+  },
+  "config": {
+    "tokenizer_name": "Qwen/Qwen2.5-7B-Instruct",
+    "model_settings": [
+      "long_context",
+      "rag",
+      "hybrid"
+    ],
+    "backend_placeholders": [
+      "transformers",
+      "vllm",
+      "sglang"
+    ],
+    "smoke_target_size": 50,
+    "prompt_token_hard_limit": 131072,
+    "free_form_short_answer_word_limit": 24,
+    "rag_retrieved_context_count": 3,
+    "hybrid_retrieved_context_count": 2,
+    "retrieved_context_char_limit": 900
+  },
+  "counts": {
+    "phase2_loaded_rows": 6543,
+    "smoke_rows": 50,
+    "prompt_packages": 150,
+    "mock_predictions": 150,
+    "mock_edge_case_predictions": 6
+  },
+  "coverage": {
+    "phase2_branch_counts": {
+      "strict_main": 4194,
+      "relaxed_v2": 2349
+    },
+    "smoke_selection_summary": {
+      "target_size": 50,
+      "actual_size": 50,
+      "fallback_reason": null,
+      "covered_values": {
+        "source_family": [
+          "longbench_v1",
+          "longbench_v2"
+        ],
+        "answer_format": [
+          "free_form",
+          "multiple_choice"
+        ],
+        "target_position_bucket": [
+          "evidence_at_begin",
+          "evidence_at_end",
+          "evidence_at_middle"
+        ],
+        "k_distractors": [
+          "16",
+          "4",
+          "8"
+        ],
+        "variant_branch": [
+          "relaxed_v2",
+          "strict_main"
+        ],
+        "source_config": [
+          "2wikimqa",
+          "default",
+          "hotpotqa",
+          "multifieldqa_en",
+          "musique",
+          "narrativeqa",
+          "passage_retrieval_en",
+          "qasper",
+          "triviaqa"
+        ]
+      },
+      "available_values": {
+        "source_family": [
+          "longbench_v1",
+          "longbench_v2"
+        ],
+        "answer_format": [
+          "free_form",
+          "multiple_choice"
+        ],
+        "target_position_bucket": [
+          "evidence_at_begin",
+          "evidence_at_end",
+          "evidence_at_middle"
+        ],
+        "k_distractors": [
+          "16",
+          "4",
+          "8"
+        ],
+        "variant_branch": [
+          "relaxed_v2",
+          "strict_main"
+        ],
+        "source_config": [
+          "2wikimqa",
+          "default",
+          "hotpotqa",
+          "multifieldqa_en",
+          "musique",
+          "narrativeqa",
+          "passage_retrieval_en",
+          "qasper",
+          "triviaqa"
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "smoke_input": "c:\\Users\\20498\\Downloads\\LLM\\phase3\\processed\\smoke_input_50.jsonl",
+    "phase3_manifest": "c:\\Users\\20498\\Downloads\\LLM\\phase3\\manifests\\phase3_manifest.json",
+    "io_contract": "c:\\Users\\20498\\Downloads\\LLM\\phase3\\docs\\io_contract.md",
+    "phase3_smoke_preview": "c:\\Users\\20498\\Downloads\\LLM\\phase3\\previews\\phase3_smoke_preview.json",
+    "prompt_audit_summary": "c:\\Users\\20498\\Downloads\\LLM\\phase3\\audit\\phase3_prompt_audit_summary.json"
+  },
+  "environment": {
+    "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "package_versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "transformers": "5.4.0"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "p1_0187f25b586e1c18fc59aeb3",
+    "global_record_id": "longbench_v1::musique::70a325ff2a0681bc4f6fd064f47bf88b4551447ac97dea96",
+    "source_family": "longbench_v1",
+    "source_dataset": "musique",
+    "source_config": "musique",
+    "source_split": "test",
+    "task_type": "multi_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "Who is Frances Freeling Broderip's sibling?",
+    "context_preview": "Passage 1: Esther Cleveland Esther Cleveland (September 9, 1893 – June 25, 1980) was the second child of Grover Cleveland, 22nd and 24th President of the United States, and his wife Frances Folsom Cleveland. Biography Esther Cleveland was born on September 9, 1893, in the White House, to the President of the United States, Grover Cleveland and the First Lady, Frances Folsom. She remains the only child of a President to have been born there. Into her maturity, the US press still referred to he...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "Tom Hood",
+        "Thomas Hood"
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 11,
+      "context_tokens": 16657,
+      "total_tokens_estimate": 16668,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "0d31d29789d2585d",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_f04157f4944d56cce9877da6",
+    "global_record_id": "longbench_v1::multifieldqa_en::40a85211345155859f3d2f7268da928f516a65ac6f8c6e08",
+    "source_family": "longbench_v1",
+    "source_dataset": "multifieldqa_en",
+    "source_config": "multifieldqa_en",
+    "source_split": "test",
+    "task_type": "single_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "What is the main topic of the text?",
+    "context_preview": "Ann's Mega Dub: 12/19/10 - 12/26/10 Got o have a penis to be an expert Thursday on NPR's Fresh Air, Terry Gross wanted to talk film and music. Since women don't know a thing about either and aren't interested in either, Terry had to find men who were 'experts.'This is C.I.'s \" Iraq snapshot Friday, December 24, 2010. Chaos and violence continue, Nouri's incomplete Cabinet continues to receive criticism, a father offers an 'excuse' for killing his own daughter, and more.Marci Stone (US Headlin...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "The main topic of the text is Iraq's politics and current situation."
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 9,
+      "context_tokens": 5735,
+      "total_tokens_estimate": 5744,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "613df5d4cb675bf2",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_cf61aae1822d9821ff548810",
+    "global_record_id": "longbench_v1::passage_retrieval_en::5243a22c8d6bf2de56bb2c824eed8a635413421ee8c72324",
+    "source_family": "longbench_v1",
+    "source_dataset": "passage_retrieval_en",
+    "source_config": "passage_retrieval_en",
+    "source_split": "test",
+    "task_type": "retrieval",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "Okubo is a Japanese football player who was born in Kanda, Fukuoka on June 9, 1982. After completing high school, he joined the J1 League team Cerezo Osaka in 2001. In his first season, Okubo played as a forward and offensive midfielder, but the team performed poorly and finis...",
+    "context_preview": "Paragraph 1: The 2010 event on Ascension Day weekend of May 13–16 saw a return of most prominent entries, except the Ford GT, as team Raeder had discontinued this project. To give teams time to rest or for repairs before the race, the night practice was scheduled on Thursday evening. In cold and wet conditions, the Farnbacher-entered Ferrari F430 GTC set the best lap time before the session was red-flagged due to fog. In Friday afternoon qualifying, held in fair weather, it crashed out and wa...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "Paragraph 9"
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 186,
+      "context_tokens": 12016,
+      "total_tokens_estimate": 12202,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "a5eb13f1f1e3bb20",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_7d32053f5f2743381497c0a5",
+    "global_record_id": "longbench_v1::triviaqa::a25fa84c3f93f3d803e7fd78a0cdd36bbf66b9d4a8432235",
+    "source_family": "longbench_v1",
+    "source_dataset": "triviaqa",
+    "source_config": "triviaqa",
+    "source_split": "test",
+    "task_type": "single_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "Passage: Headingley railway station Headingley railway station (formerly known as Headingley and Kirkstall railway station until some point early in the 20th century) is off Kirkstall Lane in Leeds, West Yorkshire, England on the Harrogate Line 3 mi north west of Leeds. The st...",
+    "context_preview": "Passage: White Wedding by Billy Idol Songfacts - Song Meanings at ... White Wedding by Billy Idol Songfacts White Wedding by Billy Idol Songfacts Songfacts Despite rumors to the contrary, this song is not about Idol's actual little sister. \"Little sister\" is slang for girlfriend. He is singing about a woman/girl he loves marrying someone else while he still loves her. Idol did have a sister who was getting married, but on an episode of VH1 Storytellers, he explained that his sister's wedding ...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "Leeds, UK",
+        "St Margaret's Primary School, Horsforth",
+        "ST Margarets Primary School",
+        "St Margarets Primary School",
+        "St margarets school",
+        "City of leeds transport area",
+        "The weather in Leeds",
+        "Leeds, Yorkshire",
+        "Knightsbridge of the North",
+        "Shakespeare Primary School",
+        "Higher Education in Leeds",
+        "Leeds, England",
+        "Leeds, West Yorkshire",
+        "Leeds",
+        "Leodis",
+        "LEEDS",
+        "Leeds – Bradford, UK",
+        "Leodensian",
+        "UN/LOCODE:GBLBA"
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 737,
+      "context_tokens": 18812,
+      "total_tokens_estimate": 19549,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "42bfe283c90aa56f",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_9ccfe8c5647513f112abccbd",
+    "global_record_id": "longbench_v1::multifieldqa_en::6caa98612cf0e2ddf58e1ba70daaf79a3ac616280fb48188",
+    "source_family": "longbench_v1",
+    "source_dataset": "multifieldqa_en",
+    "source_config": "multifieldqa_en",
+    "source_split": "test",
+    "task_type": "single_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "What is the future direction mentioned in the conclusion?",
+    "context_preview": "Paper Info Title: Is In-hospital Meta-information Useful for Abstractive Discharge Summary Generation? Publish Date: 10 Mar 2023 Author List: Mamoru Komachi (from Tokyo Metropolitan University), Takashi Okumura (from Kitami Institute of Technology), Hiromasa Horiguchi (from National Hospital Organization), Yuji Matsumoto Figure Fig. 1.Example of part of a discharge summary which is a dummy we created. Fig. 2. Overview of our proposed method.A new feature embedding layer encoding hospital, phy...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "Verifying other meta-information such as patient's gender, age, race, etc."
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 10,
+      "context_tokens": 3792,
+      "total_tokens_estimate": 3802,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "37e613f995ceef6a",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_7e1365797ea23ddec011675b",
+    "global_record_id": "longbench_v1::qmsum::7fb01a4aefc5e0620242bb052bbbb3b3a044e2a51de76db5",
+    "source_family": "longbench_v1",
+    "source_dataset": "qmsum",
+    "source_config": "qmsum",
+    "source_split": "test",
+    "task_type": "summarization",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "What did Vaughan Gething think of the mental health recovery plan when talking about the ways of continuing mental health service during the lockdown?",
+    "context_preview": "Lynne Neagle AM: Good afternoon. Can I welcome Members to the virtual meeting of the Children, Young People and Education Committee this afternoon? In accordance with Standing Order 34.19, I've determined that the public are excluded from the committee's meeting, in order to protect public health. In accordance with Standing Order 34.21, notice of this decision was included in the agenda for this meeting, which was published last Thursday. This meeting is, however, being broadcast live on Sen...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "When it comes to continuing mental health service during the lockdown, Vaughan Gething insisted that it was of great necessity to carry out a mental health recovery plan that with such a system, government can ensure the children could enjoy a healthy mental state during the school lockdown. However, at present they had not yet finished a detailed research in this job for that they were still under the cooperation with health boards to get a whole perspective of the situation."
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 26,
+      "context_tokens": 12859,
+      "total_tokens_estimate": 12885,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "4a5d69cc997d0570",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_ce9619c78f57dfdbf0b78c90",
+    "global_record_id": "longbench_v1::musique::a8db3b0b50151b8616d23b55f0f359f2ef9ba8fff740c3f2",
+    "source_family": "longbench_v1",
+    "source_dataset": "musique",
+    "source_config": "musique",
+    "source_split": "test",
+    "task_type": "multi_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "What is the symbol of the Saints from the headquarters location of Ten High's manufacturer called?",
+    "context_preview": "Passage 1: Sazerac The Sazerac is a local variation of a cognac or whiskey cocktail originally from New Orleans, named for the Sazerac de Forge et Fils brand of cognac brandy that served as its original main ingredient. The drink is most traditionally a combination of cognac or rye whiskey, absinthe, Peychaud's Bitters, and sugar, although bourbon whiskey is sometimes substituted for the rye and Herbsaint is sometimes substituted for the absinthe. Some claim it is the oldest known American co...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "fleur - de-lis",
+        "Fleur-de-lis",
+        "fleur-de-lis"
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 18,
+      "context_tokens": 16540,
+      "total_tokens_estimate": 16558,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "b1aac4ccac6da010",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  },
+  {
+    "id": "p1_2ff34b2645514fdfade4dac1",
+    "global_record_id": "longbench_v1::hotpotqa::73d978e7e37a9c7475daa9151f9ead2bd3042e72988cafdd",
+    "source_family": "longbench_v1",
+    "source_dataset": "hotpotqa",
+    "source_config": "hotpotqa",
+    "source_split": "test",
+    "task_type": "multi_document_qa",
+    "answer_format": "free_form",
+    "language": "en",
+    "question_preview": "What type of structure does 277 Park Avenue and 126 Madison Avenue have in common?",
+    "context_preview": "Passage 1: Squadron A Armory The Squadron A Armory is a former United States Army armory and was the home base of Squadron A. It took up the whole block between Madison Avenue and Park Avenue, between 94th and 95th Street. It was therefore also known as the Madison Avenue Armory. A surviving part of the building is listed on the National Register of Historic Places as Madison Avenue Facade of the Squadron A Armory and is a New York City landmark. A stone plaque with the squadron's cry \"Boutez...",
+    "gold": {
+      "type": "answers_list",
+      "answers": [
+        "building"
+      ]
+    },
+    "choices": null,
+    "meta_preview": {
+      "question_tokens": 22,
+      "context_tokens": 16088,
+      "total_tokens_estimate": 16110,
+      "is_overlong": false,
+      "phase0_record_fingerprint": "141fc35816b0ae35",
+      "phase1_standardization_notes": [
+        "longbench_v1_standardized",
+        "question_from_input",
+        "context_from_context",
+        "gold_from_answers_list"
+      ]
+    }
+  }
+]

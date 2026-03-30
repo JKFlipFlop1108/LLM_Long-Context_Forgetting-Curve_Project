@@ -1,0 +1,190 @@
+{
+  "timestamp_utc": "2026-03-30T17:47:40.738634+00:00",
+  "phase_name": "Phase 3 - Model-Facing I/O Validation and Prompt Contract Freeze",
+  "input_variant_source": "strict_plus_relaxed_v2",
+  "selected_phase2_branches": [
+    "relaxed_v2",
+    "strict_main"
+  ],
+  "phase2_branch_counts": {
+    "strict_main": 4194,
+    "relaxed_v2": 2349
+  },
+  "smoke_target_size": 50,
+  "smoke_actual_size": 50,
+  "smoke_selection_summary": {
+    "target_size": 50,
+    "actual_size": 50,
+    "fallback_reason": null,
+    "covered_values": {
+      "source_family": [
+        "longbench_v1",
+        "longbench_v2"
+      ],
+      "answer_format": [
+        "free_form",
+        "multiple_choice"
+      ],
+      "target_position_bucket": [
+        "evidence_at_begin",
+        "evidence_at_end",
+        "evidence_at_middle"
+      ],
+      "k_distractors": [
+        "16",
+        "4",
+        "8"
+      ],
+      "variant_branch": [
+        "relaxed_v2",
+        "strict_main"
+      ],
+      "source_config": [
+        "2wikimqa",
+        "default",
+        "hotpotqa",
+        "multifieldqa_en",
+        "musique",
+        "narrativeqa",
+        "passage_retrieval_en",
+        "qasper",
+        "triviaqa"
+      ]
+    },
+    "available_values": {
+      "source_family": [
+        "longbench_v1",
+        "longbench_v2"
+      ],
+      "answer_format": [
+        "free_form",
+        "multiple_choice"
+      ],
+      "target_position_bucket": [
+        "evidence_at_begin",
+        "evidence_at_end",
+        "evidence_at_middle"
+      ],
+      "k_distractors": [
+        "16",
+        "4",
+        "8"
+      ],
+      "variant_branch": [
+        "relaxed_v2",
+        "strict_main"
+      ],
+      "source_config": [
+        "2wikimqa",
+        "default",
+        "hotpotqa",
+        "multifieldqa_en",
+        "musique",
+        "narrativeqa",
+        "passage_retrieval_en",
+        "qasper",
+        "triviaqa"
+      ]
+    }
+  },
+  "prompt_package_count": 150,
+  "counts_by_setting": {
+    "long_context": 50,
+    "rag": 50,
+    "hybrid": 50
+  },
+  "counts_by_answer_format": {
+    "free_form": 24,
+    "multiple_choice": 126
+  },
+  "counts_by_variant_branch": {
+    "strict_main": 24,
+    "relaxed_v2": 126
+  },
+  "empty_prompt_count": 0,
+  "malformed_prompt_count": 0,
+  "prompt_exceeds_limit_count": 0,
+  "prompt_token_stats_by_setting": {
+    "hybrid": {
+      "min": 2429.0,
+      "max": 9522.0,
+      "mean": 5792.6,
+      "median": 5108.5,
+      "p90": 9259.6,
+      "p95": 9312.35
+    },
+    "long_context": {
+      "min": 2040.0,
+      "max": 9011.0,
+      "mean": 5342.3,
+      "median": 4695.5,
+      "p90": 8798.3,
+      "p95": 8825.35
+    },
+    "rag": {
+      "min": 586.0,
+      "max": 1767.0,
+      "mean": 800.32,
+      "median": 750.0,
+      "p90": 1012.6,
+      "p95": 1054.7999999999997
+    }
+  },
+  "prompt_token_stats_by_setting_and_answer_format": {
+    "hybrid::free_form": {
+      "min": 2964.0,
+      "max": 9338.0,
+      "mean": 5889.625,
+      "median": 4714.5,
+      "p90": 8960.0,
+      "p95": 9149.0
+    },
+    "hybrid::multiple_choice": {
+      "min": 2429.0,
+      "max": 9522.0,
+      "mean": 5774.119047619048,
+      "median": 5123.5,
+      "p90": 9256.6,
+      "p95": 9280.2
+    },
+    "long_context::free_form": {
+      "min": 2480.0,
+      "max": 8779.0,
+      "mean": 5427.125,
+      "median": 4313.5,
+      "p90": 8433.2,
+      "p95": 8606.1
+    },
+    "long_context::multiple_choice": {
+      "min": 2040.0,
+      "max": 9011.0,
+      "mean": 5326.142857142857,
+      "median": 4698.0,
+      "p90": 8800.7,
+      "p95": 8832.15
+    },
+    "rag::free_form": {
+      "min": 664.0,
+      "max": 1767.0,
+      "mean": 910.25,
+      "median": 756.5,
+      "p90": 1246.8999999999999,
+      "p95": 1506.9499999999996
+    },
+    "rag::multiple_choice": {
+      "min": 586.0,
+      "max": 1183.0,
+      "mean": 779.3809523809524,
+      "median": 750.0,
+      "p90": 976.6999999999999,
+      "p95": 1017.6999999999999
+    }
+  },
+  "mock_parse_status_counts": {
+    "parsed_success": 150
+  },
+  "mock_edge_case_parse_status_counts": {
+    "empty_free_form_answer": 3,
+    "missing_final_answer_line": 3
+  }
+}

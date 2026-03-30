@@ -1,0 +1,95 @@
+[
+  {
+    "source_family": "longbench_v1",
+    "source_config": "2wikimqa",
+    "source_split": "test",
+    "raw_record_id": "63df7238a0005c6bffc122ca97570a95eb1d3711abaee205",
+    "global_record_id": "longbench_v1::2wikimqa::63df7238a0005c6bffc122ca97570a95eb1d3711abaee205",
+    "raw_index": 64,
+    "record_fingerprint": "085d54cc324a2f67",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 8553,
+    "token_length_preview": 2333,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "Do Nick Varner and Carl Duser share the same nationality?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nNick Varner\nNick Varner (born May 15, 1948, in Owensboro, Kentucky) is an American professional pool player who was inducted into the Billiard Congress of America Hall of Fame in 1992. Varner is widely considered one of the greatest pool players of all time. Varner is a multiple world champion and has won back to back U.S. Open 9-Ball Championships, in addition to being the oldest player to ever win the WPA World Nine-ball Championship, at 51 years old.\n\nCareer\nNick D. Varner graduated from Tell City High School in Tell City, Indiana in 1966. Varner learned to play pool in his father's (Nick Varner) pool hall in Grandview, Indiana. After graduating from high school, Varner gained notoriety on the professional pool scene after he won two ACU-I Intercollegiate Championships while attending Purdue University and playing \"money games\" at an on campus pool room called \"The Hole\". A cliché given to Varner was \"Speak softly and carry a big stick\" because of the way he conducted himself as well as his competitive endeavors.In 1989, Varner became only the second man to Mike Sigel, to earn over $100,000 in prize winnings in single year, accumulating an unprecedented 8 out of the 1 ...[truncated]",
+    "answers_preview": [
+      "yes"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "Do Nick Varner and Carl Duser share the same nationality?\n\nPassage 1:\nNick Varner\nNick Varner (born May 15, 1948, in Owensboro, Kentucky) is an American professional pool player who was inducted into the Billiard Congress of America Hall of Fame in 1992. Varner is widely considered one of the greatest pool players of all time. Varner is a multiple world champion and has won back to back U.S. Open 9-Ball Championships, in addition to being the oldest player to ever win the WPA World Nine-ball Championship, at 51 years old.\n\nCareer\nNick D. Varner graduated from Tell City High School in Tell City, Indiana in 1966. Varner learned to play pool in his father's (Nick Varner) pool hall in Grandview, Indiana. After graduating from high school, Varner gained notoriety on the professional pool scene after he won two ACU-I Intercollegiate Championships while attending Purdue University and playing \"money games\" at an on campus pool room called \"The Hole\". A cliché given to Varner was \"Speak softly and carry a big stick\" because of the way he conducted himself as well as his competitive endeavors.In 1989, Varner became only the second man to Mike Sigel, to earn over $100,000 in prize winnings i ...[truncated]"
+  },
+  {
+    "source_family": "longbench_v1",
+    "source_config": "2wikimqa",
+    "source_split": "test",
+    "raw_record_id": "9ef1c9e836fb3844fe16369a346088af89b8da29e24aab1f",
+    "global_record_id": "longbench_v1::2wikimqa::9ef1c9e836fb3844fe16369a346088af89b8da29e24aab1f",
+    "raw_index": 75,
+    "record_fingerprint": "5fcb6279d058c2bc",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 16531,
+    "token_length_preview": 4739,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "Who is Sir William Gore, 3Rd Baronet's paternal grandfather?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nSir William Gore, 3rd Baronet\nSir William Gore, 3rd Baronet PC (Ire) (died 1700) was an Anglo-Irish baronet and magistrate.\nHe was the oldest son of Sir Ralph Gore, 2nd Baronet and his wife Anne Caulfeild, second daughter of William Caulfeild, 2nd Baron Caulfeild. In 1661, he succeeded his father as baronet. Gore was appointed Custos Rotulorum of Leitrim in 1684, an office he held until his death in 1700. He was sworn off the Privy Council of Ireland.He married Hannah Hamilton, daughter of James Hamilton and niece of Gustavus Hamilton, 1st Viscount Boyne, and had by her three sons and five daughters. Gore died in 1700 and was succeeded in the baronetcy by his oldest son Ralph.\nPassage 2:\nWilliam Ormsby-Gore (1779–1860)\nWilliam Ormsby-Gore (14 March 1779 – 4 May 1860), known as William Gore until 1815, was a British Member of Parliament.\n\nLife\nBorn into an Anglo-Irish family as William Gore, the eldest son of William Gore, M.P., of Woodford, County Leitrim, he was the great-great-grandson of William Gore, third and youngest son of Sir Arthur Gore, 1st Baronet, of Newtown, second son of Sir Paul Gore, 1st Baronet, of Magharabag, whose eldest son Paul was the grandfather of ...[truncated]",
+    "answers_preview": [
+      "Sir Paul Gore, 1st Baronet"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "Who is Sir William Gore, 3Rd Baronet's paternal grandfather?\n\nPassage 1:\nSir William Gore, 3rd Baronet\nSir William Gore, 3rd Baronet PC (Ire) (died 1700) was an Anglo-Irish baronet and magistrate.\nHe was the oldest son of Sir Ralph Gore, 2nd Baronet and his wife Anne Caulfeild, second daughter of William Caulfeild, 2nd Baron Caulfeild. In 1661, he succeeded his father as baronet. Gore was appointed Custos Rotulorum of Leitrim in 1684, an office he held until his death in 1700. He was sworn off the Privy Council of Ireland.He married Hannah Hamilton, daughter of James Hamilton and niece of Gustavus Hamilton, 1st Viscount Boyne, and had by her three sons and five daughters. Gore died in 1700 and was succeeded in the baronetcy by his oldest son Ralph.\nPassage 2:\nWilliam Ormsby-Gore (1779–1860)\nWilliam Ormsby-Gore (14 March 1779 – 4 May 1860), known as William Gore until 1815, was a British Member of Parliament.\n\nLife\nBorn into an Anglo-Irish family as William Gore, the eldest son of William Gore, M.P., of Woodford, County Leitrim, he was the great-great-grandson of William Gore, third and youngest son of Sir Arthur Gore, 1st Baronet, of Newtown, second son of Sir Paul Gore, 1st Barone ...[truncated]"
+  },
+  {
+    "source_family": "longbench_v1",
+    "source_config": "2wikimqa",
+    "source_split": "test",
+    "raw_record_id": "76a7a3db55c966560ad3e8d34037602d4d12714980898b78",
+    "global_record_id": "longbench_v1::2wikimqa::76a7a3db55c966560ad3e8d34037602d4d12714980898b78",
+    "raw_index": 113,
+    "record_fingerprint": "d7afba00a52142bd",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 35947,
+    "token_length_preview": 9666,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "Are H. H. Hunnewell and Bob Flanigan (Singer) of the same nationality?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nH. H. Hunnewell\nHoratio Hollis Hunnewell (July 27, 1810 – May 20, 1902) was an American railroad financier, philanthropist, amateur botanist, and one of the most prominent horticulturists in America in the nineteenth century. Hunnewell was a partner in the private banking firm of Welles & Co. Paris, France controlled by his in-laws, which specialized in trade finance between the two countries. Practicing horticulture for nearly six decades on his estate in Wellesley, Massachusetts, he was perhaps the first person to cultivate and popularize rhododendrons in the United States.\n\nEarly life\nHunnewell was born on July 27, 1810 in Watertown, Massachusetts.  He was a son of Susanna (née Cooke) Hunnewell and Dr. Walter Hunnewell, who graduated from Harvard College in 1787, in the same class with John Quincy Adams.His paternal grandparents were Revolutionary War soldier Richard Hunnewell and Eunice (née Thompson) Hunnewell, and his maternal grandparents were Phineas Cooke and Abigail (née Durant) Cooke.\n\nCareer\nHunnewell was a director of the Illinois Central Railroad from 1862 to 1871. He was a railroad entrepreneur in Kansas beginning in the 1860s, and president of the Kansas  ...[truncated]",
+    "answers_preview": [
+      "yes"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "Are H. H. Hunnewell and Bob Flanigan (Singer) of the same nationality?\n\nPassage 1:\nH. H. Hunnewell\nHoratio Hollis Hunnewell (July 27, 1810 – May 20, 1902) was an American railroad financier, philanthropist, amateur botanist, and one of the most prominent horticulturists in America in the nineteenth century. Hunnewell was a partner in the private banking firm of Welles & Co. Paris, France controlled by his in-laws, which specialized in trade finance between the two countries. Practicing horticulture for nearly six decades on his estate in Wellesley, Massachusetts, he was perhaps the first person to cultivate and popularize rhododendrons in the United States.\n\nEarly life\nHunnewell was born on July 27, 1810 in Watertown, Massachusetts.  He was a son of Susanna (née Cooke) Hunnewell and Dr. Walter Hunnewell, who graduated from Harvard College in 1787, in the same class with John Quincy Adams.His paternal grandparents were Revolutionary War soldier Richard Hunnewell and Eunice (née Thompson) Hunnewell, and his maternal grandparents were Phineas Cooke and Abigail (née Durant) Cooke.\n\nCareer\nHunnewell was a director of the Illinois Central Railroad from 1862 to 1871. He was a railroad ent ...[truncated]"
+  }
+]

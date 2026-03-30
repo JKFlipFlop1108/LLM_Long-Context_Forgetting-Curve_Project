@@ -1,0 +1,95 @@
+{
+  "timestamp_utc": "2026-03-30T16:55:20.623996+00:00",
+  "notebook_phase_name": "Phase 2 — Controlled Variants Builder for LongBench v1/v2 Query-Conditioned Records",
+  "input": {
+    "phase1_manifest_path": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\manifests\\phase1_manifest.json",
+    "phase1_processed_input": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\processed\\processed_phase1.jsonl",
+    "phase1_anomaly_sidecar_input": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\audit\\phase1_anomaly_records.jsonl",
+    "phase1_retained_rows_expected": 2653,
+    "phase1_retained_anomaly_rows_loaded": 190
+  },
+  "config": {
+    "tokenizer_name": "Qwen/Qwen2.5-7B-Instruct",
+    "target_chunk_tokens": 512,
+    "max_chunk_tokens": 768,
+    "overlap_tokens": 64,
+    "k_distractor_values": [
+      4,
+      8,
+      16
+    ],
+    "eligible_task_types": [
+      "single_document_qa",
+      "multi_document_qa",
+      "retrieval",
+      "long_in_context_learning",
+      "long_dialogue_history_understanding",
+      "code_repository_understanding",
+      "long_structured_data_understanding"
+    ],
+    "eligible_answer_formats": [
+      "free_form",
+      "multiple_choice"
+    ],
+    "chunking_token_hard_limit": 131072,
+    "chunking_char_hard_limit": 1500000,
+    "enable_relaxed_v2_salvage": true,
+    "relaxed_v2_supported_strict_failure_statuses": [
+      "not_found",
+      "ambiguous_multi_match"
+    ],
+    "relaxed_v2_min_top1_score": 2.0,
+    "relaxed_v2_min_margin": 0.35,
+    "relaxed_v2_question_token_weight": 1.0,
+    "relaxed_v2_gold_token_weight": 1.4,
+    "relaxed_v2_length_penalty": 0.15,
+    "preview_sample_size": 12
+  },
+  "outputs": {
+    "variants_output": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\processed\\processed_phase2_variants.jsonl",
+    "relaxed_v2_variants_output": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\processed\\processed_phase2_variants_v2_relaxed.jsonl",
+    "nonvariant_output": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\audit\\phase2_nonvariant_records.jsonl",
+    "audit_summary_csv": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\audit\\phase2_audit_summary.csv",
+    "audit_summary_json": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\audit\\phase2_audit_summary.json",
+    "relaxed_v2_audit_summary_csv": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\audit\\phase2_v2_relaxed_audit_summary.csv",
+    "relaxed_v2_audit_summary_json": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\audit\\phase2_v2_relaxed_audit_summary.json",
+    "preview_output": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\previews\\processed_phase2_preview.json"
+  },
+  "counts": {
+    "phase1_input_rows_seen": 2653,
+    "rows_eligible_for_chunking": 1863,
+    "rows_chunked_successfully": 1863,
+    "rows_variant_ready": 523,
+    "total_variants_generated": 4194,
+    "rows_written_to_nonvariant_sidecar": 2130
+  },
+  "strict_v2_counts": {
+    "phase1_input_rows_seen": 503,
+    "rows_eligible_for_chunking": 313,
+    "rows_chunked_successfully": 313,
+    "rows_variant_ready": 18,
+    "total_variants_generated": 162,
+    "rows_written_to_nonvariant_sidecar": 485
+  },
+  "relaxed_v2_counts": {
+    "v2_rows_seen": 503,
+    "v2_rows_routed_out_before_chunking": 190,
+    "v2_rows_eligible_for_chunking": 313,
+    "v2_rows_chunked_successfully": 313,
+    "v2_rows_with_min_distractors": 312,
+    "strict_localized_v2_rows": 18,
+    "strict_failure_candidate_rows": 294,
+    "relaxed_variant_ready_rows": 261,
+    "relaxed_total_variants_generated": 2349,
+    "strict_failed_but_unsalvageable_v2_rows": 33
+  },
+  "environment": {
+    "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "package_versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "transformers": "5.4.0"
+    }
+  }
+}

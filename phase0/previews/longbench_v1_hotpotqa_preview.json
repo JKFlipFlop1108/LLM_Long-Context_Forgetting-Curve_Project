@@ -1,0 +1,95 @@
+[
+  {
+    "source_family": "longbench_v1",
+    "source_config": "hotpotqa",
+    "source_split": "test",
+    "raw_record_id": "0a44085d7963681015a69416470b86da02135ac722d6301b",
+    "global_record_id": "longbench_v1::hotpotqa::0a44085d7963681015a69416470b86da02135ac722d6301b",
+    "raw_index": 64,
+    "record_fingerprint": "caffbdd0eb53a993",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 72215,
+    "token_length_preview": 17054,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "Jolyon James performed the role of Moonshadow in a musical by a composer of what nationality?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nAugust Hirt\nAugust Hirt (28 April 1898 – 2 June 1945) was an anatomist with Swiss and German nationality who served as a chairman at the Reich University in Strasbourg during World War II. He performed experiments with mustard gas on inmates at the Natzweiler-Struthof concentration camp and played a lead role in the murders of 86 people at Natzweiler-Struthof for the Jewish skull collection. The skeletons of his victims were meant to become specimens at the Institute of anatomy in Strasbourg, but completion of the project was stopped by the progress of the war. He was an SS-Hauptsturmführer (captain) and in 1944, an SS-Sturmbannführer (major).\n\nWorld War I, post-war education and joining the Nazi party\nHirt was the son of a Swiss business man. In 1914, he volunteered, while still a high school student, to fight in World War I on the German side. In October 1916, he was wounded in the upper jaw by a bullet. He received the Iron Cross and returned to Mannheim in 1917. He studied medicine at Heidelberg University. In 1921, he gained German citizenship. In 1922, Hirt obtained his doctorate in medicine with \"Der Grenzstrang des Sympathicus bei einigen Sauriern\" (English: The  ...[truncated]",
+    "answers_preview": [
+      "British"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "Jolyon James performed the role of Moonshadow in a musical by a composer of what nationality?\n\nPassage 1:\nAugust Hirt\nAugust Hirt (28 April 1898 – 2 June 1945) was an anatomist with Swiss and German nationality who served as a chairman at the Reich University in Strasbourg during World War II. He performed experiments with mustard gas on inmates at the Natzweiler-Struthof concentration camp and played a lead role in the murders of 86 people at Natzweiler-Struthof for the Jewish skull collection. The skeletons of his victims were meant to become specimens at the Institute of anatomy in Strasbourg, but completion of the project was stopped by the progress of the war. He was an SS-Hauptsturmführer (captain) and in 1944, an SS-Sturmbannführer (major).\n\nWorld War I, post-war education and joining the Nazi party\nHirt was the son of a Swiss business man. In 1914, he volunteered, while still a high school student, to fight in World War I on the German side. In October 1916, he was wounded in the upper jaw by a bullet. He received the Iron Cross and returned to Mannheim in 1917. He studied medicine at Heidelberg University. In 1921, he gained German citizenship. In 1922, Hirt obtained his d ...[truncated]"
+  },
+  {
+    "source_family": "longbench_v1",
+    "source_config": "hotpotqa",
+    "source_split": "test",
+    "raw_record_id": "f536646dd72a8a4f5ebddec61a67b8319dc9187d47bb7fc6",
+    "global_record_id": "longbench_v1::hotpotqa::f536646dd72a8a4f5ebddec61a67b8319dc9187d47bb7fc6",
+    "raw_index": 75,
+    "record_fingerprint": "1883705990103921",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 24209,
+    "token_length_preview": 6102,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "The winner of the the London Riders' Championship in 1953 scored how many points in the 1952 Individual Speedway World Championship?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nJack Young (speedway rider)\nJack Ellis Young (31 January 1925 in Adelaide, South Australia – 28 August 1987 in Adelaide) was a Motorcycle speedway rider who won the Speedway World Championship in 1951 and 1952. He also won the London Riders' Championship 1953 and 1954 and was a nine time South Australian Champion between 1948 and 1964.By winning the 1951 and 1952 World Championships, Young became the first Australian to win two World Championships in any form of motorsport.\n\nCareer\nAustralia\nJack Young started racing bikes with younger brother Frank on the Sand Pits at Findon in Adelaide, before starting his speedway career at the Kilburn Speedway on 9 May 1947 riding a 1926 Harley-Davidson Peashooter borrowed from his brother. There he rode alongside older brother Wally \"Joey\" Young (b. 1916 – d. 1990), and younger brother Frank. Jack and Frank both represented Australia in test matches against England. Quickly proving himself to be one of the best riders in Adelaide, Jack placed an impressive second in the SA title in 1947 (after only having raced at a couple of meetings), and would win his first South Australian Championship in 1948. He would go on to win the SA Champ ...[truncated]",
+    "answers_preview": [
+      "14"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "The winner of the the London Riders' Championship in 1953 scored how many points in the 1952 Individual Speedway World Championship?\n\nPassage 1:\nJack Young (speedway rider)\nJack Ellis Young (31 January 1925 in Adelaide, South Australia – 28 August 1987 in Adelaide) was a Motorcycle speedway rider who won the Speedway World Championship in 1951 and 1952. He also won the London Riders' Championship 1953 and 1954 and was a nine time South Australian Champion between 1948 and 1964.By winning the 1951 and 1952 World Championships, Young became the first Australian to win two World Championships in any form of motorsport.\n\nCareer\nAustralia\nJack Young started racing bikes with younger brother Frank on the Sand Pits at Findon in Adelaide, before starting his speedway career at the Kilburn Speedway on 9 May 1947 riding a 1926 Harley-Davidson Peashooter borrowed from his brother. There he rode alongside older brother Wally \"Joey\" Young (b. 1916 – d. 1990), and younger brother Frank. Jack and Frank both represented Australia in test matches against England. Quickly proving himself to be one of the best riders in Adelaide, Jack placed an impressive second in the SA title in 1947 (after only ha ...[truncated]"
+  },
+  {
+    "source_family": "longbench_v1",
+    "source_config": "hotpotqa",
+    "source_split": "test",
+    "raw_record_id": "795ed5382ff9378f90123aedc2b638c049411295c5678466",
+    "global_record_id": "longbench_v1::hotpotqa::795ed5382ff9378f90123aedc2b638c049411295c5678466",
+    "raw_index": 113,
+    "record_fingerprint": "00f3d5137ee955a8",
+    "raw_payload_keys": [
+      "_id",
+      "all_classes",
+      "answers",
+      "context",
+      "dataset",
+      "input",
+      "language",
+      "length"
+    ],
+    "char_length_preview": 66937,
+    "token_length_preview": 14521,
+    "token_audit_skipped_due_to_size_preview": false,
+    "input_preview": "Are Tantrix and Personal Preference both types of games?",
+    "question_preview": "",
+    "context_preview": "Passage 1:\nFishing rod tapers\nFishing rod tapers describe how much a fishing rod bends or flexes under pressure.  Different tapers are used for different fishing scenarios as well as for personal preference.\n\nAction\nThe action of a taper is described by the flex of the tip of a rod when pressure is applied perpendicular to the rod.  Only a section of the rod starting at the tip of the rod should bend while the remainder of the rod should stay rigid.\nVariations can be described in three main categories, fast, medium, or slow with variations in between each.  A rod with a fast taper will only flex the top 20 percent. Medium fast and medium tapers will flex approximately 30 to 60 percent of the rod respectively. If the rod has a slow taper, almost the entire rod or blank will bend or flex under pressure.\n\nUsage\nRod taper is important for several reasons. The feel for the lure being used and the fish being caught dictate the appropriate taper use.\nA fast action tip will be used when fishing jig type lures.  The angler can feel and therefore control what the lure is doing quite easily.  Since only the very tip of the rod bends, when a fish strikes the angler has ample rod shaft and back ...[truncated]",
+    "answers_preview": [
+      "yes"
+    ],
+    "choices_preview": null,
+    "gold_answer_preview": null,
+    "best_length_audit_text_preview": "Are Tantrix and Personal Preference both types of games?\n\nPassage 1:\nFishing rod tapers\nFishing rod tapers describe how much a fishing rod bends or flexes under pressure.  Different tapers are used for different fishing scenarios as well as for personal preference.\n\nAction\nThe action of a taper is described by the flex of the tip of a rod when pressure is applied perpendicular to the rod.  Only a section of the rod starting at the tip of the rod should bend while the remainder of the rod should stay rigid.\nVariations can be described in three main categories, fast, medium, or slow with variations in between each.  A rod with a fast taper will only flex the top 20 percent. Medium fast and medium tapers will flex approximately 30 to 60 percent of the rod respectively. If the rod has a slow taper, almost the entire rod or blank will bend or flex under pressure.\n\nUsage\nRod taper is important for several reasons. The feel for the lure being used and the fish being caught dictate the appropriate taper use.\nA fast action tip will be used when fishing jig type lures.  The angler can feel and therefore control what the lure is doing quite easily.  Since only the very tip of the rod bends, w ...[truncated]"
+  }
+]

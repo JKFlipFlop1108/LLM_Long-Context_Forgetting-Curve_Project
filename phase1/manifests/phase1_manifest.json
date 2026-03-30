@@ -1,0 +1,107 @@
+{
+  "timestamp_utc": "2026-03-30T14:26:44.622980+00:00",
+  "notebook_phase_name": "Phase 1 — Standardization and Strict Audit for LongBench v1/v2 Internal Schema",
+  "input": {
+    "phase0_manifest_path": "c:\\Users\\20498\\Downloads\\LLM\\phase0\\manifests\\raw_manifest.json",
+    "raw_exports": [
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_2wikimqa.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_gov_report.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_hotpotqa.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_multi_news.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_multifieldqa_en.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_musique.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_narrativeqa.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_passage_count.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_passage_retrieval_en.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_qasper.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_qmsum.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_samsum.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_trec.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_triviaqa.jsonl",
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v2.jsonl"
+    ],
+    "phase0_row_counts_by_file": {
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_hotpotqa.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_2wikimqa.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_musique.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_narrativeqa.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_qasper.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_multifieldqa_en.jsonl": 150,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_gov_report.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_qmsum.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_multi_news.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_trec.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_triviaqa.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_samsum.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_passage_count.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v1_passage_retrieval_en.jsonl": 200,
+      "C:\\Users\\20498\\Downloads\\LLM\\phase0\\raw\\longbench_v2.jsonl": 503
+    }
+  },
+  "config": {
+    "tokenizer_name": "Qwen/Qwen2.5-7B-Instruct",
+    "overlong_token_threshold": 131072,
+    "overlong_buckets": [
+      8192,
+      16384,
+      32768,
+      65536,
+      131072,
+      262144
+    ],
+    "enable_full_token_audit": true,
+    "tokenization_char_hard_limit": 2000000,
+    "preview_sample_size": 8
+  },
+  "outputs": {
+    "processed_output": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\processed\\processed_phase1.jsonl",
+    "anomaly_output": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\audit\\phase1_anomaly_records.jsonl",
+    "audit_summary_csv": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\audit\\phase1_audit_summary.csv",
+    "audit_summary_json": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\audit\\phase1_audit_summary.json",
+    "preview_output": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\previews\\processed_phase1_preview.json"
+  },
+  "counts": {
+    "candidate_rows": 3253,
+    "retained_rows": 2653,
+    "quarantined_rows": 600,
+    "anomalous_rows": 790
+  },
+  "distributions": {
+    "anomaly_counts_by_reason": {
+      "blank_question": 600,
+      "overlong_record": 190,
+      "tokenization_skipped_due_to_size": 44
+    },
+    "answer_format_distribution": {
+      "free_form": 2750,
+      "multiple_choice": 503
+    },
+    "task_type_distribution": {
+      "multi_document_qa": 725,
+      "summarization": 600,
+      "single_document_qa": 925,
+      "counting": 200,
+      "retrieval": 200,
+      "dialogue_summarization": 200,
+      "classification": 200,
+      "long_in_context_learning": 81,
+      "long_dialogue_history_understanding": 39,
+      "code_repository_understanding": 50,
+      "long_structured_data_understanding": 33
+    },
+    "overlong_counts_by_bucket": {
+      ">262144": 51,
+      ">131072": 95,
+      "tokenization_skipped_due_to_size": 44
+    }
+  },
+  "environment": {
+    "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "package_versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "transformers": "5.4.0"
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "timestamp_utc": "2026-03-30T18:11:40.258206+00:00",
+  "phase_name": "Phase 3A - Strict-Main-Only Model-Facing I/O Validation and Prompt Contract Freeze",
+  "input_variant_source": "strict_main",
+  "selected_phase2_branches": [
+    "strict_main"
+  ],
+  "phase2_branch_counts": {
+    "strict_main": 4194
+  },
+  "smoke_target_size": 50,
+  "smoke_actual_size": 50,
+  "smoke_selection_summary": {
+    "target_size": 50,
+    "actual_size": 50,
+    "fallback_reason": null,
+    "covered_values": {
+      "source_family": [
+        "longbench_v1",
+        "longbench_v2"
+      ],
+      "answer_format": [
+        "free_form",
+        "multiple_choice"
+      ],
+      "target_position_bucket": [
+        "evidence_at_begin",
+        "evidence_at_end",
+        "evidence_at_middle"
+      ],
+      "k_distractors": [
+        "16",
+        "4",
+        "8"
+      ],
+      "variant_branch": [
+        "strict_main"
+      ],
+      "source_config": [
+        "2wikimqa",
+        "default",
+        "hotpotqa",
+        "multifieldqa_en",
+        "musique",
+        "narrativeqa",
+        "passage_retrieval_en",
+        "qasper",
+        "triviaqa"
+      ]
+    },
+    "available_values": {
+      "source_family": [
+        "longbench_v1",
+        "longbench_v2"
+      ],
+      "answer_format": [
+        "free_form",
+        "multiple_choice"
+      ],
+      "target_position_bucket": [
+        "evidence_at_begin",
+        "evidence_at_end",
+        "evidence_at_middle"
+      ],
+      "k_distractors": [
+        "16",
+        "4",
+        "8"
+      ],
+      "variant_branch": [
+        "strict_main"
+      ],
+      "source_config": [
+        "2wikimqa",
+        "default",
+        "hotpotqa",
+        "multifieldqa_en",
+        "musique",
+        "narrativeqa",
+        "passage_retrieval_en",
+        "qasper",
+        "triviaqa"
+      ]
+    },
+    "uncovered_values": {
+      "source_family": [],
+      "answer_format": [],
+      "target_position_bucket": [],
+      "k_distractors": [],
+      "variant_branch": [],
+      "source_config": []
+    }
+  },
+  "prompt_package_count": 150,
+  "counts_by_setting": {
+    "long_context": 50,
+    "rag": 50,
+    "hybrid": 50
+  },
+  "counts_by_answer_format": {
+    "multiple_choice": 6,
+    "free_form": 144
+  },
+  "counts_by_variant_branch": {
+    "strict_main": 150
+  },
+  "counts_by_source_config": {
+    "default": 6,
+    "narrativeqa": 9,
+    "triviaqa": 6,
+    "multifieldqa_en": 12,
+    "qasper": 21,
+    "hotpotqa": 15,
+    "2wikimqa": 12,
+    "musique": 24,
+    "passage_retrieval_en": 45
+  },
+  "empty_prompt_count": 0,
+  "malformed_prompt_count": 0,
+  "prompt_exceeds_limit_count": 0,
+  "prompt_token_stats_by_setting": {
+    "hybrid": {
+      "min": 2936.0,
+      "max": 9657.0,
+      "mean": 5732.56,
+      "median": 4955.5,
+      "p90": 8984.1,
+      "p95": 9392.15
+    },
+    "long_context": {
+      "min": 2470.0,
+      "max": 9230.0,
+      "mean": 5289.34,
+      "median": 4560.5,
+      "p90": 8587.2,
+      "p95": 8790.3
+    },
+    "rag": {
+      "min": 601.0,
+      "max": 1767.0,
+      "mean": 822.32,
+      "median": 779.5,
+      "p90": 984.6,
+      "p95": 1036.1
+    }
+  },
+  "prompt_token_stats_by_setting_and_answer_format": {
+    "hybrid::free_form": {
+      "min": 2936.0,
+      "max": 9657.0,
+      "mean": 5706.354166666667,
+      "median": 4955.5,
+      "p90": 8954.5,
+      "p95": 9305.449999999999
+    },
+    "hybrid::multiple_choice": {
+      "min": 3298.0,
+      "max": 9425.0,
+      "mean": 6361.5,
+      "median": 6361.5,
+      "p90": 8812.3,
+      "p95": 9118.65
+    },
+    "long_context::free_form": {
+      "min": 2470.0,
+      "max": 9230.0,
+      "mean": 5271.166666666667,
+      "median": 4560.5,
+      "p90": 8558.7,
+      "p95": 8790.9
+    },
+    "long_context::multiple_choice": {
+      "min": 2664.0,
+      "max": 8787.0,
+      "mean": 5725.5,
+      "median": 5725.5,
+      "p90": 8174.7,
+      "p95": 8480.85
+    },
+    "rag::free_form": {
+      "min": 601.0,
+      "max": 1767.0,
+      "mean": 814.3333333333334,
+      "median": 769.5,
+      "p90": 971.0,
+      "p95": 1018.4
+    },
+    "rag::multiple_choice": {
+      "min": 982.0,
+      "max": 1046.0,
+      "mean": 1014.0,
+      "median": 1014.0,
+      "p90": 1039.6,
+      "p95": 1042.8
+    }
+  },
+  "prompt_token_stats_by_source_config": {
+    "2wikimqa": {
+      "min": 691.0,
+      "max": 4664.0,
+      "mean": 2632.3333333333335,
+      "median": 2792.0,
+      "p90": 4459.3,
+      "p95": 4571.05
+    },
+    "default": {
+      "min": 982.0,
+      "max": 9425.0,
+      "mean": 4367.0,
+      "median": 2981.0,
+      "p90": 9106.0,
+      "p95": 9265.5
+    },
+    "hotpotqa": {
+      "min": 709.0,
+      "max": 9352.0,
+      "mean": 5120.0,
+      "median": 7397.0,
+      "p90": 8770.2,
+      "p95": 8960.699999999999
+    },
+    "multifieldqa_en": {
+      "min": 664.0,
+      "max": 8888.0,
+      "mean": 3697.75,
+      "median": 3738.5,
+      "p90": 8073.500000000001,
+      "p95": 8643.25
+    },
+    "musique": {
+      "min": 601.0,
+      "max": 8884.0,
+      "mean": 4686.583333333333,
+      "median": 4758.0,
+      "p90": 8690.2,
+      "p95": 8790.2
+    },
+    "narrativeqa": {
+      "min": 736.0,
+      "max": 9219.0,
+      "mean": 4503.222222222223,
+      "median": 4683.0,
+      "p90": 8873.4,
+      "p95": 9046.2
+    },
+    "passage_retrieval_en": {
+      "min": 670.0,
+      "max": 9657.0,
+      "mean": 4109.822222222222,
+      "median": 3213.0,
+      "p90": 8956.0,
+      "p95": 9186.8
+    },
+    "qasper": {
+      "min": 626.0,
+      "max": 4750.0,
+      "mean": 2593.1428571428573,
+      "median": 2644.0,
+      "p90": 4700.0,
+      "p95": 4733.0
+    },
+    "triviaqa": {
+      "min": 1048.0,
+      "max": 5342.0,
+      "mean": 3473.8333333333335,
+      "median": 3887.0,
+      "p90": 5127.0,
+      "p95": 5234.5
+    }
+  },
+  "mock_parse_status_counts": {
+    "parsed_success": 150
+  },
+  "mock_edge_case_parse_status_counts": {
+    "missing_final_answer_line": 3,
+    "empty_free_form_answer": 3
+  },
+  "strict_only_distribution_summary": {
+    "strict_only_branch_counts_loaded": {
+      "strict_main": 4194
+    },
+    "smoke_set_size": 50,
+    "coverage_achieved": {
+      "source_family": [
+        "longbench_v1",
+        "longbench_v2"
+      ],
+      "answer_format": [
+        "free_form",
+        "multiple_choice"
+      ],
+      "target_position_bucket": [
+        "evidence_at_begin",
+        "evidence_at_end",
+        "evidence_at_middle"
+      ],
+      "k_distractors": [
+        "16",
+        "4",
+        "8"
+      ],
+      "variant_branch": [
+        "strict_main"
+      ],
+      "source_config": [
+        "2wikimqa",
+        "default",
+        "hotpotqa",
+        "multifieldqa_en",
+        "musique",
+        "narrativeqa",
+        "passage_retrieval_en",
+        "qasper",
+        "triviaqa"
+      ]
+    },
+    "uncovered_values": {
+      "source_family": [],
+      "answer_format": [],
+      "target_position_bucket": [],
+      "k_distractors": [],
+      "variant_branch": [],
+      "source_config": []
+    },
+    "counts_by_answer_format": {
+      "multiple_choice": 2,
+      "free_form": 48
+    },
+    "counts_by_source_family": {
+      "longbench_v2": 2,
+      "longbench_v1": 48
+    },
+    "counts_by_source_config": {
+      "default": 2,
+      "narrativeqa": 3,
+      "triviaqa": 2,
+      "multifieldqa_en": 4,
+      "qasper": 7,
+      "hotpotqa": 5,
+      "2wikimqa": 4,
+      "musique": 8,
+      "passage_retrieval_en": 15
+    },
+    "counts_by_target_position_bucket": {
+      "evidence_at_begin": 14,
+      "evidence_at_end": 18,
+      "evidence_at_middle": 18
+    },
+    "counts_by_k_distractors": {
+      "16": 17,
+      "8": 18,
+      "4": 15
+    }
+  }
+}

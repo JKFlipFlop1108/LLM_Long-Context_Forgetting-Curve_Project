@@ -1,0 +1,217 @@
+{
+  "timestamp_utc": "2026-03-30T18:12:02.159955+00:00",
+  "notebook_phase_name": "Phase 3A - Strict-Main-Only Model-Facing I/O Validation and Prompt Contract Freeze",
+  "input": {
+    "phase2_manifest_path": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\manifests\\phase2_manifest.json",
+    "phase2_strict_input": "c:\\Users\\20498\\Downloads\\LLM\\phase2\\processed\\processed_phase2_variants.jsonl",
+    "input_variant_source": "strict_main",
+    "selected_phase2_branches": [
+      "strict_main"
+    ]
+  },
+  "config": {
+    "tokenizer_name": "Qwen/Qwen2.5-7B-Instruct",
+    "model_settings": [
+      "long_context",
+      "rag",
+      "hybrid"
+    ],
+    "backend_placeholders": [
+      "transformers",
+      "vllm",
+      "sglang"
+    ],
+    "smoke_target_size": 50,
+    "prompt_token_hard_limit": 131072,
+    "free_form_short_answer_word_limit": 24,
+    "rag_retrieved_context_count": 3,
+    "hybrid_retrieved_context_count": 2,
+    "retrieved_context_char_limit": 900
+  },
+  "counts": {
+    "phase2_loaded_rows": 4194,
+    "smoke_rows": 50,
+    "prompt_packages": 150,
+    "mock_predictions": 150,
+    "mock_edge_case_predictions": 6
+  },
+  "coverage": {
+    "phase2_branch_counts": {
+      "strict_main": 4194
+    },
+    "strict_only_distribution_summary": {
+      "strict_only_branch_counts_loaded": {
+        "strict_main": 4194
+      },
+      "smoke_set_size": 50,
+      "coverage_achieved": {
+        "source_family": [
+          "longbench_v1",
+          "longbench_v2"
+        ],
+        "answer_format": [
+          "free_form",
+          "multiple_choice"
+        ],
+        "target_position_bucket": [
+          "evidence_at_begin",
+          "evidence_at_end",
+          "evidence_at_middle"
+        ],
+        "k_distractors": [
+          "16",
+          "4",
+          "8"
+        ],
+        "variant_branch": [
+          "strict_main"
+        ],
+        "source_config": [
+          "2wikimqa",
+          "default",
+          "hotpotqa",
+          "multifieldqa_en",
+          "musique",
+          "narrativeqa",
+          "passage_retrieval_en",
+          "qasper",
+          "triviaqa"
+        ]
+      },
+      "uncovered_values": {
+        "source_family": [],
+        "answer_format": [],
+        "target_position_bucket": [],
+        "k_distractors": [],
+        "variant_branch": [],
+        "source_config": []
+      },
+      "counts_by_answer_format": {
+        "multiple_choice": 2,
+        "free_form": 48
+      },
+      "counts_by_source_family": {
+        "longbench_v2": 2,
+        "longbench_v1": 48
+      },
+      "counts_by_source_config": {
+        "default": 2,
+        "narrativeqa": 3,
+        "triviaqa": 2,
+        "multifieldqa_en": 4,
+        "qasper": 7,
+        "hotpotqa": 5,
+        "2wikimqa": 4,
+        "musique": 8,
+        "passage_retrieval_en": 15
+      },
+      "counts_by_target_position_bucket": {
+        "evidence_at_begin": 14,
+        "evidence_at_end": 18,
+        "evidence_at_middle": 18
+      },
+      "counts_by_k_distractors": {
+        "16": 17,
+        "8": 18,
+        "4": 15
+      }
+    },
+    "smoke_selection_summary": {
+      "target_size": 50,
+      "actual_size": 50,
+      "fallback_reason": null,
+      "covered_values": {
+        "source_family": [
+          "longbench_v1",
+          "longbench_v2"
+        ],
+        "answer_format": [
+          "free_form",
+          "multiple_choice"
+        ],
+        "target_position_bucket": [
+          "evidence_at_begin",
+          "evidence_at_end",
+          "evidence_at_middle"
+        ],
+        "k_distractors": [
+          "16",
+          "4",
+          "8"
+        ],
+        "variant_branch": [
+          "strict_main"
+        ],
+        "source_config": [
+          "2wikimqa",
+          "default",
+          "hotpotqa",
+          "multifieldqa_en",
+          "musique",
+          "narrativeqa",
+          "passage_retrieval_en",
+          "qasper",
+          "triviaqa"
+        ]
+      },
+      "available_values": {
+        "source_family": [
+          "longbench_v1",
+          "longbench_v2"
+        ],
+        "answer_format": [
+          "free_form",
+          "multiple_choice"
+        ],
+        "target_position_bucket": [
+          "evidence_at_begin",
+          "evidence_at_end",
+          "evidence_at_middle"
+        ],
+        "k_distractors": [
+          "16",
+          "4",
+          "8"
+        ],
+        "variant_branch": [
+          "strict_main"
+        ],
+        "source_config": [
+          "2wikimqa",
+          "default",
+          "hotpotqa",
+          "multifieldqa_en",
+          "musique",
+          "narrativeqa",
+          "passage_retrieval_en",
+          "qasper",
+          "triviaqa"
+        ]
+      },
+      "uncovered_values": {
+        "source_family": [],
+        "answer_format": [],
+        "target_position_bucket": [],
+        "k_distractors": [],
+        "variant_branch": [],
+        "source_config": []
+      }
+    }
+  },
+  "outputs": {
+    "smoke_input": "c:\\Users\\20498\\Downloads\\LLM\\phase3a\\processed\\smoke_input_50_strict.jsonl",
+    "phase3a_manifest": "c:\\Users\\20498\\Downloads\\LLM\\phase3a\\manifests\\phase3a_manifest.json",
+    "io_contract_strict": "c:\\Users\\20498\\Downloads\\LLM\\phase3a\\docs\\io_contract_strict.md",
+    "phase3a_smoke_preview": "c:\\Users\\20498\\Downloads\\LLM\\phase3a\\previews\\phase3a_smoke_preview.json",
+    "prompt_audit_summary": "c:\\Users\\20498\\Downloads\\LLM\\phase3a\\audit\\phase3a_prompt_audit_summary.json"
+  },
+  "environment": {
+    "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "package_versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.1",
+      "transformers": "5.4.0"
+    }
+  }
+}

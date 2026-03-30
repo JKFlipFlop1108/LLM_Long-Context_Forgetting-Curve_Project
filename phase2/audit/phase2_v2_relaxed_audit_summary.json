@@ -1,0 +1,153 @@
+{
+  "timestamp_utc": "2026-03-30T16:55:25.840950+00:00",
+  "phase_name": "Phase 2 — Controlled Variants Builder for LongBench v1/v2 Query-Conditioned Records",
+  "branch_name": "relaxed_v2_salvage",
+  "input_phase1_manifest_path": "c:\\Users\\20498\\Downloads\\LLM\\phase1\\manifests\\phase1_manifest.json",
+  "tokenizer_name": "Qwen/Qwen2.5-7B-Instruct",
+  "row_counts": {
+    "v2_rows_seen": 503,
+    "v2_rows_routed_out_before_chunking": 190,
+    "v2_rows_eligible_for_chunking": 313,
+    "v2_rows_chunked_successfully": 313,
+    "v2_rows_with_min_distractors": 312,
+    "strict_localized_v2_rows": 18,
+    "strict_failure_candidate_rows": 294,
+    "relaxed_variant_ready_rows": 261,
+    "relaxed_total_variants_generated": 2349,
+    "strict_failed_but_unsalvageable_v2_rows": 33
+  },
+  "strict_main_v2_counts": {
+    "phase1_input_rows_seen": 503,
+    "rows_eligible_for_chunking": 313,
+    "rows_chunked_successfully": 313,
+    "rows_variant_ready": 18,
+    "total_variants_generated": 162,
+    "rows_written_to_nonvariant_sidecar": 485
+  },
+  "final_variant_counts": {
+    "strict_main_total_variants_generated": 4194,
+    "strict_main_v2_total_variants_generated": 162,
+    "relaxed_v2_total_variants_generated": 2349
+  },
+  "counts_by_previous_strict_failure_reason": {
+    "not_found": 255,
+    "ambiguous_multi_match": 39
+  },
+  "counts_by_relaxed_success_previous_strict_failure_reason": {
+    "not_found": 229,
+    "ambiguous_multi_match": 32
+  },
+  "counts_by_relaxed_unsalvageable_reason": {
+    "relaxed_margin_too_small": 33
+  },
+  "counts_by_strict_nonrelaxation_status": {
+    "context_exceeds_practical_chunking_token_limit": 146,
+    "context_exceeds_practical_chunking_char_limit": 44,
+    "too_few_distractors_for_min_k": 1
+  },
+  "counts_by_source_config_and_previous_strict_failure_reason": {
+    "default": {
+      "not_found": 255,
+      "ambiguous_multi_match": 39
+    }
+  },
+  "counts_by_source_config_and_relaxed_confidence": {
+    "default": {
+      "high": 229,
+      "medium": 32
+    }
+  },
+  "counts_by_task_type": {
+    "long_in_context_learning": 81,
+    "single_document_qa": 175,
+    "multi_document_qa": 125,
+    "long_dialogue_history_understanding": 39,
+    "code_repository_understanding": 50,
+    "long_structured_data_understanding": 33
+  },
+  "counts_by_evidence_localization_method": {
+    "question_aware_lexical_ranking": 229,
+    "question_aware_lexical_tiebreak": 32
+  },
+  "counts_by_evidence_localization_confidence": {
+    "high": 229,
+    "medium": 32
+  },
+  "counts_by_target_position_bucket": {
+    "evidence_at_begin": 783,
+    "evidence_at_middle": 783,
+    "evidence_at_end": 783
+  },
+  "counts_by_k_distractors": {
+    "4": 783,
+    "8": 783,
+    "16": 783
+  },
+  "variant_token_stats": {
+    "min": 1975.0,
+    "max": 9212.0,
+    "mean": 5314.473392933163,
+    "median": 4638.0,
+    "p90": 8754.0,
+    "p95": 8782.0
+  },
+  "relaxed_score_top1_stats": {
+    "min": 7.216395324324493,
+    "max": 198.34115092203868,
+    "mean": 61.280564079332,
+    "median": 53.74092525827101,
+    "p90": 110.27969447174324,
+    "p95": 133.00714511245127
+  },
+  "relaxed_score_top2_stats": {
+    "min": 3.8,
+    "max": 169.1519932451584,
+    "mean": 54.68366811480406,
+    "median": 46.67125411962359,
+    "p90": 96.47943792023925,
+    "p95": 124.30179711687033
+  },
+  "relaxed_score_margin_stats": {
+    "min": 0.35541382850608016,
+    "max": 69.39380221070519,
+    "mean": 6.5968959645279455,
+    "median": 3.2665460299226794,
+    "p90": 15.667331176311933,
+    "p95": 21.87866337201097
+  },
+  "by_source_config": [
+    {
+      "source_config": "default",
+      "v2_rows_seen": 503,
+      "v2_rows_routed_out_before_chunking": 190,
+      "v2_rows_eligible_for_chunking": 313,
+      "v2_rows_chunked_successfully": 313,
+      "v2_rows_with_min_distractors": 312,
+      "strict_localized_v2_rows": 18,
+      "strict_failure_candidate_rows": 294,
+      "relaxed_variant_ready_rows": 261,
+      "relaxed_total_variants_generated": 2349,
+      "strict_failed_but_unsalvageable_v2_rows": 33,
+      "task_type_counts": "{\"code_repository_understanding\": 50, \"long_dialogue_history_understanding\": 39, \"long_in_context_learning\": 81, \"long_structured_data_understanding\": 33, \"multi_document_qa\": 125, \"single_document_qa\": 175}",
+      "strict_failure_status_counts": "{\"ambiguous_multi_match\": 39, \"not_found\": 255}",
+      "strict_nonrelaxation_status_counts": "{\"context_exceeds_practical_chunking_char_limit\": 44, \"context_exceeds_practical_chunking_token_limit\": 146, \"too_few_distractors_for_min_k\": 1}",
+      "relaxed_success_by_previous_strict_failure_reason": "{\"ambiguous_multi_match\": 32, \"not_found\": 229}",
+      "relaxed_unsalvageable_reason_counts": "{\"relaxed_margin_too_small\": 33}",
+      "evidence_localization_method_counts": "{\"question_aware_lexical_ranking\": 229, \"question_aware_lexical_tiebreak\": 32}",
+      "evidence_localization_confidence_counts": "{\"high\": 229, \"medium\": 32}",
+      "target_position_bucket_counts": "{\"evidence_at_begin\": 783, \"evidence_at_end\": 783, \"evidence_at_middle\": 783}",
+      "k_distractors_counts": "{\"16\": 783, \"4\": 783, \"8\": 783}",
+      "variant_token_min": 1975.0,
+      "variant_token_max": 9212.0,
+      "variant_token_mean": 5314.473392933163,
+      "variant_token_median": 4638.0,
+      "variant_token_p90": 8754.0,
+      "variant_token_p95": 8782.0,
+      "relaxed_score_top1_mean": 61.280564079332,
+      "relaxed_score_top1_p90": 110.27969447174324,
+      "relaxed_score_top2_mean": 54.68366811480406,
+      "relaxed_score_margin_mean": 6.5968959645279455,
+      "relaxed_score_margin_p90": 15.667331176311933
+    }
+  ]
+}
